@@ -1,0 +1,34 @@
+{
+	"projects": [
+		{
+			"name": "terrarium",
+			"repo": "Luckystrike561/terrarium",
+			"kind": "TypeScript app",
+			"description": "Every AI coding agent on your machine, as a pixel-art character in an isometric office.",
+			"tagline": "AI agents in a pixel office",
+			"install": "npm install && npm run build",
+			"href": "https://luckystrike561.github.io/terrarium/",
+			"logo": ""
+		},
+		{
+			"name": "jarvis",
+			"repo": "Luckystrike561/jarvis",
+			"kind": "Rust CLI",
+			"description": "Just Another Rather Very Intelligent System: one TUI for every task runner in your repo.",
+			"tagline": "every task runner, one TUI",
+			"install": "curl -fsSL …/jarvis/install.sh | bash",
+			"href": "https://github.com/Luckystrike561/jarvis",
+			"logo": ""
+		},
+		{
+			"name": "runpick",
+			"repo": "Luckystrike561/runpick",
+			"kind": "devbox plugin",
+			"description": "Pick a devbox script with fzf and run it.",
+			"tagline": "fzf for devbox scripts",
+			"install": "include github:Luckystrike561/runpick",
+			"href": "https://luckystrike561.github.io/runpick/",
+			"logo": ""
+		}
+	]
+}

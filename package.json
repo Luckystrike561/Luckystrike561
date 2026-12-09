@@ -1,0 +1,14 @@
+{
+  "name": "luckystrike561-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "sharp": "^0.35.5",
+    "simple-icons": "^16.33.0",
+    "subset-font": "^2.9.0"
+  }
+}
