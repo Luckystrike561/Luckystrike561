@@ -36,7 +36,7 @@
 	],
 	"stars": 14,
 	"issues": {
-		"count": 3,
+		"count": 2,
 		"query": "user:Luckystrike561 is:public archived:false is:open is:issue -author:app/dependabot -author:app/renovate"
 	},
 	"prs": {
@@ -48,16 +48,16 @@
 		"followers": 10,
 		"public_repos": 4,
 		"prs": 178,
-		"prs_merged": 151,
+		"prs_merged": 152,
 		"year": 2026,
-		"contributions_year": 6301,
-		"contributions_all": 11630,
-		"streak_current": 12,
+		"contributions_year": 6304,
+		"contributions_all": 11633,
+		"streak_current": 13,
 		"streak_longest": 67,
 		"languages": {
-			"TypeScript": 3197928,
+			"TypeScript": 3204344,
 			"Rust": 497718,
-			"GDScript": 319545,
+			"GDScript": 358296,
 			"Python": 279120,
 			"HTML": 244502,
 			"JavaScript": 133300,
