@@ -40,7 +40,7 @@
 		"query": "user:Luckystrike561 is:public archived:false is:open is:issue -author:app/dependabot -author:app/renovate"
 	},
 	"prs": {
-		"count": 1,
+		"count": 0,
 		"query": "user:Luckystrike561 is:public archived:false is:open is:pr -author:app/dependabot -author:app/renovate draft:false"
 	},
 	"github": {
@@ -48,10 +48,10 @@
 		"followers": 10,
 		"public_repos": 7,
 		"prs": 192,
-		"prs_merged": 165,
+		"prs_merged": 166,
 		"year": 2026,
-		"contributions_year": 6446,
-		"contributions_all": 11775,
+		"contributions_year": 6471,
+		"contributions_all": 11800,
 		"streak_current": 6,
 		"streak_longest": 67,
 		"languages": {
